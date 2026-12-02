@@ -1,5 +1,5 @@
 window.SCHOLARSHIP_DATA = {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-02",
   "scholarships": [
     {
       "id": "fulbright_foreign",
@@ -714,7 +714,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Application deadlines vary by country — typically December to March. Apply through the Swiss Embassy in your home country.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-04-30",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships"
     },
@@ -1096,7 +1096,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Highly competitive — around 100–150 scholarships per year globally. Financial need is as important as academic merit.",
       "deadline": "2026-12-31",
       "notificationDate": "2027-05-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Extremely High",
       "link": "https://www.akdn.org/our-agencies/aga-khan-foundation/international-scholarship-programme"
     },
@@ -1227,7 +1227,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Many different programs — Global Network Scholarship, Junior Faculty Development, and others. Check OSF website for current open programs.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://www.opensocietyfoundations.org"
     },
@@ -1542,7 +1542,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Most PhD students at NUS receive some form of funding. Top candidates receive full NUS Research Scholarship automatically.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://ngs.nus.edu.sg"
     },
@@ -1798,7 +1798,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Joint program by A*STAR, NUS, NTU, SUTD, and SIT. Three intakes per year. STEM-focused research scholarship.",
       "deadline": "2027-01-01",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.a-star.edu.sg/scholarships/astar-graduate-academy"
     },
@@ -2032,7 +2032,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Almost all admitted international students at KAIST receive full financial support. KAIST consistently ranks in the global top 50 for engineering.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-02-28",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://admission.kaist.ac.kr/intl-graduate"
     },
@@ -2279,7 +2279,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Administered by Norwegian universities — contact HK-dir or the specific institution for quota places available.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://hkdir.no"
     },
@@ -2831,7 +2831,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Princeton provides 100% funding to all admitted PhD students — one of the most generous policies among US universities. Fellowship for all 5–7 years.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Extremely High",
       "link": "https://gradschool.princeton.edu/financial-support"
     },
@@ -2891,7 +2891,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Berkeley Fellows receive a 5-year funding package. The Berkeley Fellowship is the most prestigious — only 50 awarded per year university-wide.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://grad.berkeley.edu/financial/fellowships"
     },
@@ -2953,7 +2953,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Duke PhD students receive 5-year funding packages. The James B. Duke Fellowship adds an additional $5,000 supplement for the most outstanding students.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-15",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://gradschool.duke.edu/financial-support"
     },
@@ -3197,7 +3197,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "U of T PhD students receive a minimum funding commitment from the department and SGS combined. Top students may receive Connaught or President's awards on top.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://sgs.utoronto.ca/awards"
     },
@@ -3226,7 +3226,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "All eligible international PhD students at UBC receive this award automatically. Additional scholarships and RA/TA funding typically supplement it.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://www.grad.ubc.ca"
     },
@@ -3358,7 +3358,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "RWTH Aachen ranks among the top 10 European technical universities. Many scholarships tied to research groups — contact faculty directly.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-02-28",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://www.rwth-aachen.de/go/id/bgkn"
     },
@@ -3390,7 +3390,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "HKUST is globally top-ranked for engineering and business. PhD studentships are virtually universal for admitted students. Cost of living in Hong Kong is high — consider accommodation budget.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://sfao.hkust.edu.hk/informationfor.php?program=postgraduates"
     },
@@ -3419,7 +3419,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "The Presidential PhD Scholar is one of the highest-valued PhD awards in Asia. Standard PhD studentship covers most admitted students.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://gradsch.hku.hk"
     },
@@ -3448,7 +3448,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "CUHK is a QS top-50 global university and top-5 in Asia. PhD studentships are near-universal for admitted students. Apply through CUHK online application system.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://www.gs.cuhk.edu.hk"
     },
@@ -3612,7 +3612,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Most UTokyo PhD students receive MEXT funding or research assistantships. PEAK is UTokyo's flagship English UG program.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://www.u-tokyo.ac.jp"
     },
@@ -3643,7 +3643,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Waseda has over 1,000 international students per year. Many programs taught in English. Multiple scholarship streams — check the Waseda scholarship database.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://www.waseda.jp"
     },
@@ -3799,7 +3799,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "NUS School of Computing is consistently top-5 globally for CS. Research groups in AI, systems, security, HCI, and data science. Most admitted students receive full funding.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://www.comp.nus.edu.sg"
     },
@@ -3990,7 +3990,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Dutch PhDs are employment contracts with full salary and benefits — not student scholarships. Vacancies posted continuously at careers.tudelft.nl.",
       "deadline": "2026-12-31",
       "notificationDate": "2027-03-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.tudelft.nl/over-tu-delft/werken-bij-tu-delft/vacatures"
     },
@@ -4176,7 +4176,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "The AU prioritizes Pan-African institutions like the Pan African University (PAU) which has 5 institutes across Africa covering STEM, social sciences, and governance.",
       "deadline": "2026-12-31",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Medium",
       "link": "https://au.int"
     },
@@ -4457,7 +4457,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "LASPAU manages fellowship programs for Latin American governments and institutions. Not a direct application — must be nominated through bilateral programs.",
       "deadline": "2026-12-31",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://laspau.harvard.edu"
     },
@@ -4526,7 +4526,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "One of Latin America's most generous national scholarship programs. Covers study at Oxford, MIT, ETH Zurich, etc. Bond: must return and work in Colombia.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-04-30",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://minciencias.gov.co/convocatorias/formacion-y-vinculacion-del-capital-humano-de-alto-nivel/becas-para-estudios-al"
     },
@@ -4654,7 +4654,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "AMIDEAST administers several US government and private foundation programs in the MENA region including English Access Microscholarship Program.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://www.amideast.org/our-work/find-a-scholarship"
     },
@@ -4688,7 +4688,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "DLI combines a graduate scholarship with a direct pathway to USAID employment. Very selective. Check USAID careers for current cycle.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-04-30",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://www.usaid.gov"
     },
@@ -4718,7 +4718,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Multiple programs under the British Council arts umbrella. International collaboration grants pair artists from different countries. Separate from educational scholarships.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-02-28",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://www.britishcouncil.org/arts/cultural-skills-and-development"
     },
@@ -4749,7 +4749,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "CalArts is one of the world's most prestigious arts institutions. Merit awards are competitive — portfolio quality is the primary criterion.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-02-28",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://calarts.edu"
     },
@@ -4781,7 +4781,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "RICS offers multiple bursary and scholarship programs for students in property, construction, and land. Check RICS Foundation website for current open awards.",
       "deadline": "2026-12-31",
       "notificationDate": "2027-03-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Medium",
       "link": "https://www.rics.org"
     },
@@ -4906,7 +4906,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Aurora focuses on research cooperation in Arctic sciences. Strong in climate, ecology, marine science, and indigenous studies.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-02-28",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://hkdir.no"
     },
@@ -4997,7 +4997,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "IKY manages Greece's state scholarship program. Also administers EU/ESF-funded scholarships. Several programs for incoming international students under bilateral agreements.",
       "deadline": "2026-12-31",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Medium",
       "link": "https://www.iky.gr/en"
     },
@@ -5217,7 +5217,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Israel's universities are world-class in tech, medicine, and STEM. Technion and Weizmann Institute are global leaders in science and engineering.",
       "deadline": "2026-12-31",
       "notificationDate": "2027-03-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Medium",
       "link": "https://mfa.gov.il/MFA/InternationalOrg/Scholarships"
     },
@@ -5345,7 +5345,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Canada participates in the Commonwealth Scholarship Plan as part of its Official Development Assistance. Deadlines vary by country.",
       "deadline": "2026-12-31",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.scholarships-bourses.gc.ca"
     },
@@ -5554,7 +5554,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Multiple regional programs: US/Canada, EMEA, APAC. Check Google Scholarships page for your region's current program name and eligibility.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://buildyourfuture.withgoogle.com/scholarships"
     },
@@ -5711,7 +5711,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "J.P. Morgan scholarships often come with mentoring, networking, and fast-track to internship. Check local J.P. Morgan office for your country's program.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-02-28",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://careers.jpmorgan.com/global/en/students/programs/scholarships"
     },
@@ -5837,7 +5837,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Apply through your home university's international office — you cannot apply directly to Erasmus+. Your university must have an agreement with the European institution.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://erasmus-plus.ec.europa.eu"
     },
@@ -5896,7 +5896,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Universities including Exeter, Leeds, Sheffield, Birmingham, and Nottingham have historically offered early-bird incentives. Check directly at application — conditions change annually.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-01-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Low",
       "link": "https://www.ucas.com"
     },
@@ -5989,7 +5989,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "One of the most generous private scholarships for arts graduate students in the US. Up to $50,000/year — rare in the arts funding landscape.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-04-30",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://www.jkcf.org"
     },
@@ -6562,7 +6562,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "CHED also has scholarships for non-faculty students through various programs. Faculty Development Programs are the largest channel for overseas study support.",
       "deadline": "2026-12-31",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Medium",
       "link": "https://ched.gov.ph/scholarships"
     },
@@ -6594,7 +6594,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "VIED manages Vietnam's overseas scholarship programs. Also check 322/165 and 911 programs for doctoral training. Apply through your provincial Department of Education and Training.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://vied.vn"
     },
@@ -6721,7 +6721,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "No separate application in most cases — Cambridge identifies eligible applicants automatically. Some regional awards (Cambridge-India, Cambridge-Africa) require separate applications.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://www.cambridgetrust.org"
     },
@@ -6753,7 +6753,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Hague Academy is the world's leading institution for international law. Short intensive programs (3 weeks) — certificates and diplomas, not degrees. Summer and winter sessions.",
       "deadline": "2026-12-01",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://www.hagueacademy.nl"
     },
@@ -6815,7 +6815,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "A year at Harvard — fellows take courses and develop professionally. The oldest journalism fellowship in the world (founded 1938).",
       "deadline": "2027-01-01",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://nieman.harvard.edu"
     },
@@ -7068,7 +7068,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Kyoto University has produced the most Nobel Prize winners in Asia (18 as of 2024). Strong in physics, chemistry, biology, and humanities. MEXT scholarship application is the main funding route.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://www.kyoto-u.ac.jp"
     },
@@ -7159,7 +7159,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Scotland's flagship international scholarship attracts talent from 6 key markets. Apply directly through the Scottish university you are applying to.",
       "deadline": "2026-12-31",
       "notificationDate": "2027-03-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Medium",
       "link": "https://www.scotland.org/study/saltire-scholarships"
     },
@@ -7190,7 +7190,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Strong focus on Lusophone countries. Also offers scholarships for Portuguese language study (language-learner grants).",
       "deadline": "2026-11-30",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://www.instituto-camoes.pt"
     },
@@ -7251,7 +7251,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "IKY manages Greece's state scholarship program. Also administers EU/ESF-funded scholarships. Several programs for incoming international students under bilateral agreements.",
       "deadline": "2026-12-31",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Medium",
       "link": "https://www.iky.gr/en"
     },
@@ -7348,7 +7348,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Joint program between FAO and the Italian government. Programs at universities including Bologna, Florence, Turin, and Padua.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-02-28",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://www.fao.org"
     },
@@ -7408,7 +7408,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Aurora focuses on research cooperation in Arctic sciences. Strong in climate, ecology, marine science, and indigenous studies.",
       "deadline": "2026-11-30",
       "notificationDate": "2027-02-28",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://hkdir.no"
     },
