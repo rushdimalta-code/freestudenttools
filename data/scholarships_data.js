@@ -1,5 +1,5 @@
 window.SCHOLARSHIP_DATA = {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "scholarships": [
     {
       "id": "fulbright_foreign",
@@ -1418,7 +1418,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Uniquely combines scholarship funding with a leadership development programme run by the Hoffmann Centre for Sustainable Resource Economy.",
       "deadline": "2027-01-10",
       "notificationDate": "2027-06-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme"
     },
@@ -5746,7 +5746,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Around 15–20 scholarships per year. Covers study at MIT, Harvard, Oxford, Cambridge, LSE, and equivalent institutions. Very generous cap.",
       "deadline": "2026-12-10",
       "notificationDate": "2027-05-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://www.inlaksfoundation.org"
     },
@@ -7437,7 +7437,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Reuben College is focused on technology, sustainability, and society. Reuben scholarships are highly competitive but cover all costs.",
       "deadline": "2027-01-10",
       "notificationDate": "2027-03-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://www.reuben.ox.ac.uk"
     },
