@@ -1,5 +1,5 @@
 window.SCHOLARSHIP_DATA = {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "scholarships": [
     {
       "id": "fulbright_foreign",
@@ -749,7 +749,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Institutions nominate candidates — contact your target French university directly to express interest and obtain their nomination.",
       "deadline": "2027-01-13",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     },
