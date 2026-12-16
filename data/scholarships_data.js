@@ -1,5 +1,5 @@
 window.SCHOLARSHIP_DATA = {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-16",
   "scholarships": [
     {
       "id": "fulbright_foreign",
@@ -89,7 +89,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Covers doctoral, master's, and split-site (PhD) awards. Managed in partnership with UK universities.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-04-30",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://cscuk.fcdo.gov.uk/scholarships"
     },
@@ -458,7 +458,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Scholarships attached to specific Joint Master programs. Over 100 programs available. Each program has its own deadline — check the Erasmus Mundus Catalogue.",
       "deadline": "2027-01-15",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
     },
@@ -683,7 +683,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "100+ universities in Hungary. Applications open in November and close in January. Check the Stipendium Hungaricum portal for your country's sending organisation.",
       "deadline": "2027-01-15",
       "notificationDate": "2027-05-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Medium",
       "link": "https://stipendiumhungaricum.hu/apply"
     },
@@ -936,7 +936,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Multiple programs under NAWA covering short-term and full-degree scholarships. Check NAWA website for current open calls.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://nawa.gov.pl/en/students"
     },
@@ -1161,7 +1161,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Closed to new applications in some countries — check Ford Foundation website for active partner countries and organisations.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-05-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://www.fordfoundation.org/work/our-grants/grants-database"
     },
@@ -1450,7 +1450,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Apply to ETH Zurich master's program first — scholarship application submitted after conditional admission. Deadline: December 15.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://ethz.ch"
     },
@@ -1513,7 +1513,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Applied for alongside TU Delft admissions application. Program-specific — check TU Delft's scholarship page for eligible programs.",
       "deadline": "2027-01-15",
       "notificationDate": "2027-03-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.tudelft.nl"
     },
@@ -1574,7 +1574,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "No separate application needed — automatically considered for all high-achieving international applicants to ANU.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-02-28",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-chancellors-international-scholarship"
     },
@@ -2098,7 +2098,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Apply through UNSW admissions — no separate scholarship form. Automatically considered for high-achieving applicants.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-01-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://www.unsw.edu.au"
     },
@@ -2127,7 +2127,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Over 1,200 entrance awards distributed annually. Major entrance scholarships (e.g., Scholarships of Excellence) require separate application.",
       "deadline": "2027-01-15",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.mcgill.ca"
     },
@@ -2447,7 +2447,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Sciences Po also participates in the Eiffel Scholarship. Some awards are program-specific — check at point of admission.",
       "deadline": "2027-01-15",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.sciencespo.fr/en/academics/financial-aid-and-scholarships"
     },
@@ -2513,7 +2513,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Focus on technical and development fields that contribute to Arab world economic development.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-04-30",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://arabfund.org/en/scholarships"
     },
@@ -2707,7 +2707,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "HEC Paris offers 30+ scholarship programs for international students, including regional-specific awards (Africa, Asia, Americas).",
       "deadline": "2027-01-15",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.hec.edu"
     },
@@ -2740,7 +2740,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Harvard funds the vast majority of PhD students admitted to GSAS. Funding is multi-year and renewable. Apply to the PhD program — no separate scholarship form.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Extremely High",
       "link": "https://gsas.harvard.edu/financial-support"
     },
@@ -2773,7 +2773,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Presidential Fellows are the cream of each year's admitted PhD class. Funding continues through research assistantships after year 1. Apply to MIT — fellowship is automatic if selected.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-03-15",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Extremely High",
       "link": "https://gradadmissions.mit.edu/costs-funding/funding-mit-graduate-education"
     },
@@ -2802,7 +2802,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Yale guarantees funding for all PhD students admitted to GSAS for the first 5–6 years. Apply to the doctoral program — automatic consideration.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Extremely High",
       "link": "https://gsas.yale.edu/funding"
     },
@@ -2861,7 +2861,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "PhD students admitted to GSAS receive multi-year funding packages. Some departments offer named fellowships with additional funding.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Extremely High",
       "link": "https://www.gsas.columbia.edu/content/financial-support"
     },
@@ -2924,7 +2924,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "UChicago offers one of the most comprehensive PhD funding packages in the US. Humanities and social sciences are fully guaranteed for 5 years.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Extremely High",
       "link": "https://grad.uchicago.edu"
     },
@@ -2986,7 +2986,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "JHU is known for research opportunities, especially in biomedical sciences and public health. PhD funding is near-universal.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://www.jhu.edu/graduate-studies"
     },
@@ -3291,7 +3291,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "LMU Excellent is a structured doctoral program with additional mentoring and networking. Separate from the Deutschlandstipendium. Apply via LMU Münster website.",
       "deadline": "2027-01-15",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Medium",
       "link": "https://www.en.lmu.de"
     },
@@ -3958,7 +3958,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "DTU is consistently ranked top 5 in Europe for engineering. PhD vacancies are advertised on dtu.dk/jobcenter. Apply to specific open positions.",
       "deadline": "2027-01-15",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Medium",
       "link": "https://www.dtu.dk"
     },
@@ -5059,7 +5059,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "MRC DTPs are based at UK universities (UCL, Edinburgh, Cambridge, Oxford, Manchester, etc.). Each has its own application process and deadline. Check UKRI for the DTP list.",
       "deadline": "2027-01-15",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://mrc.ukri.org/skills-careers/studentships/mrc-doctoral-training-partnerships-dtps"
     },
@@ -5152,7 +5152,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "One of UK's leading STEM institutions. Auto-considered for all international undergraduates who meet the academic threshold.",
       "deadline": "2027-01-15",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.imperial.ac.uk"
     },
@@ -5494,7 +5494,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Wharton awards significant financial aid to MBA students. Forté Fellowship (women in business), Consortium fellowships (underrepresented minorities), and named awards.",
       "deadline": "2027-01-15",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://mba.wharton.upenn.edu"
     },
@@ -5775,7 +5775,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Check the Forté Foundation website for the full list of partner schools. Each school manages its own Forté Fellowship within their admissions process.",
       "deadline": "2027-01-15",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.fortefoundation.org"
     },
@@ -5958,7 +5958,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Only for US citizens/nationals/permanent residents from underrepresented minorities. Covers undergraduate through PhD in any field.",
       "deadline": "2027-01-15",
       "notificationDate": "2027-03-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://www.gmsp.org"
     },
@@ -6435,7 +6435,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Covers energy, climate, materials science, bioinformatics, and any computationally intensive science. Mandatory practicum at DOE labs (Argonne, Oak Ridge, Lawrence Berkeley, etc.).",
       "deadline": "2027-01-14",
       "notificationDate": "2027-04-15",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://www.krellinst.org/csgf"
     },
@@ -7004,7 +7004,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "ETH Zurich is ranked #7 globally and #1 in continental Europe. ESOP provides CHF 24,000/year — substantial but Switzerland is expensive. Separate from the base ETH scholarship.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-03-31",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://esop.ethz.ch"
     },
@@ -7221,7 +7221,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "AECID manages Spain's main international scholarship program. Strong focus on Latin America and the Caribbean. Also see: Fundación Carolina scholarships.",
       "deadline": "2026-12-15",
       "notificationDate": "2027-04-30",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Medium",
       "link": "https://www.aecid.es/EN/becas-y-lectorados"
     },
