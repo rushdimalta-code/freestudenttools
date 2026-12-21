@@ -1,5 +1,5 @@
 window.UNI_DATA = {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "countries": [
     "Australia",
     "Canada",
