@@ -1,5 +1,5 @@
 window.SCHOLARSHIP_DATA = {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "scholarships": [
     {
       "id": "fulbright_foreign",
@@ -3138,7 +3138,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Warwick's flagship scholarship for international PhD students. Covers full overseas fees which is rare among UK scholarships.",
       "deadline": "2027-01-22",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://warwick.ac.uk"
     },
@@ -6910,7 +6910,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "EMBO has 1,800 member scientists. Fellowships are prestigious in life sciences. 'Outgoing' fellows go from Europe to labs outside Europe. Applications are accepted year-round with fixed cut-off dates; the next hard deadline is 22 January 2027.",
       "deadline": "2027-01-22",
       "notificationDate": "2027-05-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://www.embo.org/funding/fellowships-awards-and-grants/postdoctoral-fellowships"
     },
