@@ -1,5 +1,5 @@
 window.SCHOLARSHIP_DATA = {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "scholarships": [
     {
       "id": "fulbright_foreign",
