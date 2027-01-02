@@ -1,5 +1,5 @@
 window.SCHOLARSHIP_DATA = {
-  "lastUpdated": "2027-01-01",
+  "lastUpdated": "2027-01-02",
   "scholarships": [
     {
       "id": "fulbright_foreign",
@@ -779,7 +779,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Apply through your chosen Dutch university — not through a central portal. Each university has its own deadline and eligibility criteria.",
       "deadline": "2027-02-01",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Medium",
       "link": "https://www.studyinholland.nl/scholarships/holland-scholarship"
     },
@@ -870,7 +870,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Applicants apply to the program and the scholarship simultaneously. Programs offered at Flemish universities (KU Leuven, Ghent, etc.).",
       "deadline": "2027-02-01",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.vliruos.be"
     },
@@ -1798,7 +1798,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Joint program by A*STAR, NUS, NTU, SUTD, and SIT. Three intakes per year. STEM-focused research scholarship.",
       "deadline": "2027-01-01",
       "notificationDate": "2027-04-30",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "High",
       "link": "https://www.a-star.edu.sg/scholarships/astar-graduate-academy"
     },
@@ -2065,7 +2065,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Three award levels based on GPA. No separate application form — scholarship considered alongside master's application.",
       "deadline": "2027-02-01",
       "notificationDate": "2027-05-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.universiteitleiden.nl"
     },
@@ -2644,7 +2644,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "The OTS is managed by Nuffic Neso offices in eligible countries. Not all countries participate. Check Nuffic website for your country's OTS office.",
       "deadline": "2027-02-01",
       "notificationDate": "2027-05-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Medium",
       "link": "https://www.studyinholland.nl"
     },
@@ -3710,7 +3710,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Highly competitive — very few awards per year. Combined with the national Holland Scholarship for maximum benefit.",
       "deadline": "2027-02-01",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://www.uva.nl"
     },
@@ -3739,7 +3739,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "One of the most generous Dutch university scholarships. The home-institution nomination requirement means only one or two students per partner university can apply.",
       "deadline": "2027-02-01",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://www.rug.nl/education/international-students/scholarships-grants/rug-scholarship"
     },
@@ -4022,7 +4022,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "KTH is Scandinavia's leading technical university and Europe's top 10 for engineering. Sweden has tuition for non-EU students — scholarship offsets the cost.",
       "deadline": "2027-02-01",
       "notificationDate": "2027-05-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.kth.se"
     },
@@ -6274,7 +6274,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Wellcome funds over 1,000 PhD students. Apply to specific Wellcome-funded programs at UCL, Edinburgh, Oxford, Cambridge, Sanger Institute, and others — not to Wellcome directly.",
       "deadline": "2027-02-01",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://wellcome.org"
     },
@@ -6815,7 +6815,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "A year at Harvard — fellows take courses and develop professionally. The oldest journalism fellowship in the world (founded 1938).",
       "deadline": "2027-01-01",
       "notificationDate": "2027-04-30",
-      "status": "closing_soon",
+      "status": "closed",
       "competitionLevel": "Very High",
       "link": "https://nieman.harvard.edu"
     },
@@ -6940,7 +6940,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Sweden charges tuition for non-EU students — Lund scholarships cover the full fee. Lund is ranked top 100 globally with strong programs in sustainability, engineering, social sciences, and law.",
       "deadline": "2027-02-01",
       "notificationDate": "2027-05-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "High",
       "link": "https://www.lunduniversity.lu.se"
     },
@@ -6970,7 +6970,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "Utrecht Excellence Scholarship is among the most generous Dutch university scholarships for international students. Utrecht is ranked top 100 globally.",
       "deadline": "2027-02-01",
       "notificationDate": "2027-05-31",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://www.uu.nl/en/education/masters-programmes/scholarships-and-grants/utrecht-excellence-scholarships"
     },
@@ -7377,7 +7377,7 @@ window.SCHOLARSHIP_DATA = {
       "notes": "NCAA scholarships are awarded by individual universities — not by NCAA itself. Must be recruited. International athletes CAN receive full athletic scholarships.",
       "deadline": "2027-02-01",
       "notificationDate": "2027-04-30",
-      "status": "open",
+      "status": "closing_soon",
       "competitionLevel": "Very High",
       "link": "https://www.ncaa.org/sports/2013/10/3/student-athlete-experience.aspx"
     },
